@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean starter interface for an AI agent application.">
+  <title>Orbit AI — Agent Boilerplate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Orbit AI home"><span class="brand-mark">✦</span><span>orbit<span class="brand-muted">.ai</span></span></a>
+      <button class="new-chat" id="newChatBtn">＋ <span>New conversation</span></button>
+      <p class="side-label">WORKSPACE</p>
+      <nav class="nav">
+        <a class="nav-item active" href="#"><span>◫</span> Assistant</a>
+        <a class="nav-item" href="#capabilities"><span>⌘</span> Capabilities</a>
+        <a class="nav-item" href="#settings"><span>⚙</span> Settings</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span>Starter environment</span>
+        <div class="profile"><div class="avatar">U</div><div><b>Workspace user</b><small>Local demo</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div><span class="eyebrow">WORKSPACE / ASSISTANT</span><h1>AI Assistant</h1></div>
+        <div class="top-actions"><span class="connection"><i></i> Demo mode</span><button class="icon-btn" id="clearBtn" title="Clear conversation" aria-label="Clear conversation">↺</button></div>
+      </header>
+
+      <section class="chat-area">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon">✦</div>
+          <p class="eyebrow">YOUR AI WORKSPACE</p>
+          <h2>What can I help<br><em>you build today?</em></h2>
+          <p class="welcome-copy">Ask a question, explore an idea, or start a task. This starter UI is ready to connect to your own AI backend.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me plan a new web app">✧ <span>Plan a new web app</span><b>↗</b></button>
+            <button class="suggestion" data-prompt="Explain how AI agents work">⌘ <span>Explain AI agents</span><b>↗</b></button>
+            <button class="suggestion" data-prompt="Create a JavaScript learning roadmap">▤ <span>Create a learning roadmap</span><b>↗</b></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <section class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="promptInput" rows="1" placeholder="Message your assistant..." aria-label="Message your assistant"></textarea>
+          <div class="composer-footer">
+            <span class="hint">Enter to send · Shift + Enter for a new line</span>
+            <button class="send-btn" type="submit" aria-label="Send message">↑</button>
+          </div>
+        </form>
+        <p class="disclaimer">Orbit AI starter · Demo responses are local and may not be accurate.</p>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
